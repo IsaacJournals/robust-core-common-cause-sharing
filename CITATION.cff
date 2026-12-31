@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: "Stable cost sharing when common-cause failure rates are uncertain: a robust core for cooperative performance sharing with preventive maintenance: code and results"
+authors:
+  - family-names: Senthil
+    given-names: Gowri
+    affiliation: "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India"
+    orcid: "https://orcid.org/0009-0001-8392-3251"
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/IsaacJournals/robust-core-common-cause-sharing"

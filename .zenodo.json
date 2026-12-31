@@ -1,0 +1,21 @@
+{
+  "title": "Stable cost sharing when common-cause failure rates are uncertain: a robust core for cooperative performance sharing with preventive maintenance: code and results",
+  "description": "Python code and result files for the paper of the same title: robust (worst-case) cost game under a beta-factor common-cause ambiguity set, preventive-maintenance stage, 1,002-instance test bed, 1,500-instance sweep and the IEEE RTS-96 area 1 case study with a 20-setting stress test.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Senthil, Gowri",
+      "affiliation": "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India",
+      "orcid": "0009-0001-8392-3251"
+    }
+  ],
+  "keywords": [
+    "cooperative game",
+    "robust core",
+    "common-cause failure",
+    "beta-factor model",
+    "preventive maintenance",
+    "IEEE RTS-96"
+  ]
+}

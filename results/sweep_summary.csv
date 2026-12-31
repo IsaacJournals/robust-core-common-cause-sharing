@@ -1,0 +1,6 @@
+quantity,subset,k,n,share,wilson_lo,wilson_hi,value
+robust core empty,all,0,1500,0.0,0.0,0.0025544307603765975,
+x^R outside robust core,all,0,1500,0.0,0.0,0.0025544307603765975,
+maintenance core empty,all,0,1500,0.0,0.0,0.0025544307603765975,
+largest maintenance least-core value,all,,1500,,,,-0.16445347200187443
+worst case at upper end of interval,all,1500,1500,1.0,0.9974455692396235,1.0,
